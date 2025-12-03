@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Exact Layout</title>
+    <style>
+        body {
+            font-family: Arial;
+        }
+
+        .frame {
+            width: 900px;
+            margin: auto;
+            border: 2px solid black;
+            padding: 20px;
+        }
+
+        .top-section {
+            border: 1px solid black;
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+
+        
+        .row1 {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .logo {
+            width: 120px;
+            height: 90px;
+            background: #5aa;
+            color: white;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .long-box {
+            width: 500px;
+            height: 25px;
+            background: #5a9;
+        }
+        .long-box2 {
+            border: 1px solid black;
+            width: 200px;
+            height: 15px;
+            background: rgb(240, 243, 242);
+        }
+
+       
+        .row2 {
+            margin-left: 140px;  
+            margin-top: 10px;
+        }
+
+        
+        .row3 {
+            margin-left: 140px;
+            margin-top: 10px;
+            display: flex;
+            gap: 10px;
+        }
+
+        .small-box {
+            width: 80px;
+            height: 20px;
+            background: #5a9;
+        }
+
+        /* Middle section */
+        .middle {
+            display: flex;
+            margin-top: 20px;
+        }
+
+        .nav {
+            width: 180px;
+            height: 250px;
+            border: 1px solid black;
+            padding: 10px;
+        }
+
+        .content {
+            flex: 1;
+            border: 1px solid black;
+            margin-left: 20px;
+            padding: 10px;
+            height: 250px;
+        }
+
+        .white-space {
+            margin-top: 10px;
+            color: gray;
+        }
+
+        .footer {
+            margin-top: 20px;
+            height: 40px;
+            background: #5a9;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="frame">
+
+        <div class="top-section">
+
+            
+            <div class="row1">
+                <div class="logo">LOGO</div>
+                <div class="long-box"></div>
+            </div>
+
+            
+            <div class="row2">
+                <div class="long-box2"></div>
+            </div>
+
+            
+            <div class="row3">
+                <div class="small-box"></div>
+                <div class="small-box"></div>
+                <div class="small-box"></div>
+                <div class="small-box"></div>
+                <div class="small-box"></div>
+            </div>
+
+        </div>
+
+        <div class="middle">
+            <div class="nav">Navigation</div>
+            <div class="content">Content</div>
+        </div>
+
+        <div class="white-space">White Space</div>
+
+        <div class="footer"><center>Footer</center></div>
+
+    </div>
+</body>
+</html>
